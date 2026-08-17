@@ -1,0 +1,8 @@
+{
+  "name": "Remix TikTok HD Uploader Pro",
+  "description": "Upload high quality, uncompressed 4K Ultra HD videos and images to TikTok with AI enhancement, bitrate bypass, and audio boost.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
